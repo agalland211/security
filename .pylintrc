@@ -1,0 +1,3 @@
+[main]
+# Disable assert-used warning
+disable = assert-used

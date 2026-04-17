@@ -1,0 +1,14 @@
+[tool.bandit]
+exclude_dirs = ["venv", "test"]
+skips = ["B101"]
+
+[tool.pytest.ini_options]
+testpaths = ["test"]
+python_files = ["test_*.py", "*_test.py"]
+
+[tool.black]
+line-length = 88
+
+[tool.isort]
+profile = "black"
+line_length = 88
